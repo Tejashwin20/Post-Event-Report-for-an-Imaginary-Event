@@ -1,0 +1,51 @@
+ Submission by: Tejashwini Pilli
+
+ Problem Chosen
+
+Post-Event Report for an Imaginary Event
+
+ Solution
+
+ Event Overview
+
+Last week we conducted an imaginary event called **Tech Collaboration Sprint**. The purpose of the event was to simulate a real developer collaboration environment where participants worked together to solve small automation problems using GitHub.
+
+The event lasted for about **3 hours** and included problem selection, development, testing, and final presentations.
+
+What Happened
+
+At the beginning of the event, participants were introduced to the goal of the sprint: building useful developer tools using GitHub workflows and automation scripts.
+
+Participants were divided into small groups. Each group selected a problem statement and began working on their solutions. One of the key tasks chosen was creating a **GitHub workflow that automatically labels issues as "overdue" if there are no comments within 48 hours**.
+
+Teams created repositories, wrote automation scripts, and tested their workflows using sample issues. At the end of the session, each group presented their solution and explained how their automation worked.
+
+ What Worked Well
+
+* The problem statements were clear and easy to understand.
+* GitHub made collaboration simple and effective.
+* Participants gained practical experience with automation workflows.
+* Most teams successfully completed working prototypes.
+
+ What Didn’t Work Well
+
+* Some participants faced environment setup problems.
+* A few teams were unfamiliar with GitHub Actions syntax.
+* The development time was slightly limited.
+
+ What We Would Do Differently
+
+* Share setup instructions before the event.
+* Provide a short introduction to GitHub Actions.
+* Increase the development time.
+* Include mentors to help participants solve technical issues.
+
+ Conclusion
+
+The event successfully demonstrated how developers can collaborate using GitHub to build automation tools. Participants gained valuable hands-on experience with workflows, issue management, and teamwork.
+
+ Work Link 
+https://github.com/Tejashwin20/Post-Event-Report-for-an-Imaginary-Event/new/main
+## What I’d Improve With More Time
+
+With more time, I would improve the automation workflow by adding better logging, error handling, and additional labels for different inactivity levels.
